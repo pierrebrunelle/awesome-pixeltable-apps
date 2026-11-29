@@ -1,5 +1,29 @@
 [
   {
+    "name": "sailing regattas",
+    "repo": "pixeltable-regatta-results",
+    "url": "https://github.com/pierrebrunelle/pixeltable-regatta-results",
+    "pitch": "Migrate sailing-regatta results from CSV exports into Pixeltable tables, with timedelta arithmetic on Timestamp and Date columns for cutoffs, elapsed time across a daylight saving change, protest windows and appeal deadlines",
+    "date": "2026-11-29",
+    "features": [
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "etl",
+      "sailing",
+      "timestamps",
+      "pandas",
+      "batch-etl",
+      "multimodal",
+      "ai"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-regatta-results?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-regatta-results/main/.github/social-preview.png"
+  },
+  {
     "name": "organ-recital takes",
     "repo": "pixeltable-recital-keyframes",
     "url": "https://github.com/pierrebrunelle/pixeltable-recital-keyframes",
