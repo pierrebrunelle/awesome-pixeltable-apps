@@ -1,5 +1,31 @@
 [
   {
+    "name": "foundry crucible pours",
+    "repo": "pixeltable-crucible-pours",
+    "url": "https://github.com/pierrebrunelle/pixeltable-crucible-pours",
+    "pitch": "A scheduled Python pipeline for factory-floor video: upload foundry pour recordings to a background route, split them into frames, flag molten-metal spills, and upsert the furnace log idempotently",
+    "date": "2026-11-30",
+    "features": [
+      "serving",
+      "computed",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "data-pipeline",
+      "foundry",
+      "manufacturing",
+      "video-analytics",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-crucible-pours?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-crucible-pours/main/.github/social-preview.png"
+  },
+  {
     "name": "sailing regattas",
     "repo": "pixeltable-regatta-results",
     "url": "https://github.com/pierrebrunelle/pixeltable-regatta-results",
