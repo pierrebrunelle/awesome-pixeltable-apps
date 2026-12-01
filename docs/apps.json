@@ -1,5 +1,30 @@
 [
   {
+    "name": "aquarium tanks",
+    "repo": "pixeltable-aquarium-tanks",
+    "url": "https://github.com/pierrebrunelle/pixeltable-aquarium-tanks",
+    "pitch": "A water-quality API for home and shop aquariums: tank profiles, test-kit readings and range alerts, served from your own FastAPI app (uvicorn) or pxt service",
+    "date": "2026-12-01",
+    "features": [
+      "serving",
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "aquarium",
+      "water-quality",
+      "fishkeeping",
+      "fastapi",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-aquarium-tanks?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-aquarium-tanks/main/.github/social-preview.png"
+  },
+  {
     "name": "foundry crucible pours",
     "repo": "pixeltable-crucible-pours",
     "url": "https://github.com/pierrebrunelle/pixeltable-crucible-pours",
