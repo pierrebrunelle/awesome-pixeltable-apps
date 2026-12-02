@@ -1,5 +1,30 @@
 [
   {
+    "name": "soil-core microscopy slides",
+    "repo": "pixeltable-soil-core-slides",
+    "url": "https://github.com/pierrebrunelle/pixeltable-soil-core-slides",
+    "pitch": "A batch ETL for soil-core microscopy slides: import a Hugging Face dataset into Pixeltable, tile every slide with an iterator view, take a stratified validation sample and export the tiles to a PyTorch DataLoader",
+    "date": "2026-12-02",
+    "features": [
+      "computed",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "etl",
+      "microscopy",
+      "pytorch",
+      "huggingface-datasets",
+      "batch-etl",
+      "multimodal",
+      "ai"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-soil-core-slides?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-soil-core-slides/main/.github/social-preview.png"
+  },
+  {
     "name": "aquarium tanks",
     "repo": "pixeltable-aquarium-tanks",
     "url": "https://github.com/pierrebrunelle/pixeltable-aquarium-tanks",
