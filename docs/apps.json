@@ -1,5 +1,29 @@
 [
   {
+    "name": "compost windrow turns",
+    "repo": "pixeltable-compost-windrow-turns",
+    "url": "https://github.com/pierrebrunelle/pixeltable-compost-windrow-turns",
+    "pitch": "A compost yard pipeline that runs on a schedule: idempotent probe readings, time zone aware timestamps, a turn decision as a computed column and a rate-limited async forecast lookup",
+    "date": "2026-12-04",
+    "features": [
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "data-pipeline",
+      "compost",
+      "pipeline-orchestration",
+      "scheduled-jobs",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-compost-windrow-turns?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-compost-windrow-turns/main/.github/social-preview.png"
+  },
+  {
     "name": "food bank pantry",
     "repo": "pixeltable-food-bank-pantry",
     "url": "https://github.com/pierrebrunelle/pixeltable-food-bank-pantry",
