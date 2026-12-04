@@ -1,5 +1,32 @@
 [
   {
+    "name": "food bank pantry",
+    "repo": "pixeltable-food-bank-pantry",
+    "url": "https://github.com/pierrebrunelle/pixeltable-food-bank-pantry",
+    "pitch": "A food bank pantry assistant: policy documents split by heading into an embedding index, stock levels with days-of-supply, and a gpt-4o-mini agent that answers from the best passage or calls a low-stock tool",
+    "date": "2026-12-03",
+    "features": [
+      "secrets",
+      "computed",
+      "indexes",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "rag",
+      "food-bank",
+      "nonprofit",
+      "rag-agent",
+      "secrets-management",
+      "multimodal",
+      "ai"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-food-bank-pantry?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-food-bank-pantry/main/.github/social-preview.png"
+  },
+  {
     "name": "soil-core microscopy slides",
     "repo": "pixeltable-soil-core-slides",
     "url": "https://github.com/pierrebrunelle/pixeltable-soil-core-slides",
