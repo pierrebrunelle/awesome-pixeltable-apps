@@ -1,5 +1,29 @@
 [
   {
+    "name": "pottery kilns",
+    "repo": "pixeltable-pottery-kilns",
+    "url": "https://github.com/pierrebrunelle/pixeltable-pottery-kilns",
+    "pitch": "A pottery studio's kiln firing log as a command-line tool: Pixeltable tables with Date and Timestamp primary keys, a cone-band UDF, schema evolution with pxt schema diff/update, and the pxt CLI for lookups, history and moves",
+    "date": "2026-12-05",
+    "features": [
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "cli",
+      "pottery",
+      "ceramics",
+      "kiln",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-pottery-kilns?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-pottery-kilns/main/.github/social-preview.png"
+  },
+  {
     "name": "compost windrow turns",
     "repo": "pixeltable-compost-windrow-turns",
     "url": "https://github.com/pierrebrunelle/pixeltable-compost-windrow-turns",
