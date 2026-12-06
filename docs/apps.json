@@ -1,5 +1,29 @@
 [
   {
+    "name": "maple-sugaring tours",
+    "repo": "pixeltable-maple-sugaring-tours",
+    "url": "https://github.com/pierrebrunelle/pixeltable-maple-sugaring-tours",
+    "pitch": "Turn written tour-stop scripts into spoken narration with a text-to-speech pipeline: OpenAI TTS in a computed column, audio mastering, a transcription round-trip check, silence-aware segments and a local llama.cpp teaser",
+    "date": "2026-12-06",
+    "features": [
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "multimodal",
+      "tts",
+      "maple-syrup",
+      "narration",
+      "ai",
+      "data-infrastructure",
+      "computed-columns"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-maple-sugaring-tours?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-maple-sugaring-tours/main/.github/social-preview.png"
+  },
+  {
     "name": "pottery kilns",
     "repo": "pixeltable-pottery-kilns",
     "url": "https://github.com/pierrebrunelle/pixeltable-pottery-kilns",
