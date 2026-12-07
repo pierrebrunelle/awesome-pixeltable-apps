@@ -1,5 +1,29 @@
 [
   {
+    "name": "track cycling velodrome timing",
+    "repo": "pixeltable-velodrome-lap-timing",
+    "url": "https://github.com/pierrebrunelle/pixeltable-velodrome-lap-timing",
+    "pitch": "Velodrome lap-timing dashboard: microsecond transponder crossings become lap times, speeds, leaderboards and photo finishes, as group_by reports in a static HTML page",
+    "date": "2026-12-07",
+    "features": [
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "analytics",
+      "sports-timing",
+      "cycling",
+      "leaderboard",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-velodrome-lap-timing?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-velodrome-lap-timing/main/.github/social-preview.png"
+  },
+  {
     "name": "maple-sugaring tours",
     "repo": "pixeltable-maple-sugaring-tours",
     "url": "https://github.com/pierrebrunelle/pixeltable-maple-sugaring-tours",
