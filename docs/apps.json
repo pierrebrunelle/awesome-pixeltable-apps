@@ -1,5 +1,31 @@
 [
   {
+    "name": "piano tuning visits",
+    "repo": "pixeltable-piano-tuning-visits",
+    "url": "https://github.com/pierrebrunelle/pixeltable-piano-tuning-visits",
+    "pitch": "Piano-tuning visit labels: transcribe technicians' voice memos with Whisper, export the visits to a SQL database or CSV for reviewers, import the labels back, and diff or revert each batch by table version",
+    "date": "2026-12-08",
+    "features": [
+      "versioning",
+      "computed",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "data-labeling",
+      "piano-tuning",
+      "whisper",
+      "sqlite",
+      "data-versioning",
+      "multimodal",
+      "ai"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-piano-tuning-visits?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-piano-tuning-visits/main/.github/social-preview.png"
+  },
+  {
     "name": "track cycling velodrome timing",
     "repo": "pixeltable-velodrome-lap-timing",
     "url": "https://github.com/pierrebrunelle/pixeltable-velodrome-lap-timing",
