@@ -1,5 +1,31 @@
 [
   {
+    "name": "falconry mews weights",
+    "repo": "pixeltable-falconry-mews-weights",
+    "url": "https://github.com/pierrebrunelle/pixeltable-falconry-mews-weights",
+    "pitch": "Falconry mews weight log with an audit trail: parse scale readings, keep bad cells as errors, pin versions for the vet, revert a bad batch, and detect a pinned version whose number was reused",
+    "date": "2026-12-09",
+    "features": [
+      "versioning",
+      "computed",
+      "indexes"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "data-versioning",
+      "falconry",
+      "audit-log",
+      "multimodal",
+      "ai",
+      "data-infrastructure",
+      "computed-columns"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-falconry-mews-weights?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-falconry-mews-weights/main/.github/social-preview.png"
+  },
+  {
     "name": "piano tuning visits",
     "repo": "pixeltable-piano-tuning-visits",
     "url": "https://github.com/pierrebrunelle/pixeltable-piano-tuning-visits",
