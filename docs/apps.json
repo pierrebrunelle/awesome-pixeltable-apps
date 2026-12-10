@@ -1,5 +1,30 @@
 [
   {
+    "name": "lighthouse keeper logbook",
+    "repo": "pixeltable-lighthouse-keeper-logbook",
+    "url": "https://github.com/pierrebrunelle/pixeltable-lighthouse-keeper-logbook",
+    "pitch": "A lighthouse keeper's logbook API: parallel keepers post watch entries, notes are graded and embedded for semantic search, and every entry is mirrored to a SQL table, served by pxt service",
+    "date": "2026-12-10",
+    "features": [
+      "serving",
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "lighthouse",
+      "logbook",
+      "concurrency",
+      "fastapi",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-lighthouse-keeper-logbook?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-lighthouse-keeper-logbook/main/.github/social-preview.png"
+  },
+  {
     "name": "falconry mews weights",
     "repo": "pixeltable-falconry-mews-weights",
     "url": "https://github.com/pierrebrunelle/pixeltable-falconry-mews-weights",
