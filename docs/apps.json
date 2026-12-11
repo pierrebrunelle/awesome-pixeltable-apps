@@ -1,5 +1,30 @@
 [
   {
+    "name": "sourdough starter feedings",
+    "repo": "pixeltable-sourdough-starter-ledger",
+    "url": "https://github.com/pierrebrunelle/pixeltable-sourdough-starter-ledger",
+    "pitch": "A bakery's sourdough starter feeding log migrated from SQLite and a CSV export into Pixeltable: hourly rise readings become one Array column, and hydration, peak rise and vigor are computed columns",
+    "date": "2026-12-11",
+    "features": [
+      "computed",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "etl",
+      "sourdough",
+      "baking",
+      "sqlite",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-sourdough-starter-ledger?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-sourdough-starter-ledger/main/.github/social-preview.png"
+  },
+  {
     "name": "lighthouse keeper logbook",
     "repo": "pixeltable-lighthouse-keeper-logbook",
     "url": "https://github.com/pierrebrunelle/pixeltable-lighthouse-keeper-logbook",
