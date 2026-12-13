@@ -1,5 +1,30 @@
 [
   {
+    "name": "ice rink resurfacing",
+    "repo": "pixeltable-ice-rink-resurfacing",
+    "url": "https://github.com/pierrebrunelle/pixeltable-ice-rink-resurfacing",
+    "pitch": "A scheduled ice rink pipeline: idempotent ticks ingest ice-surface checks from three time zones, computed local dates and ISO weeks decide when to resurface, a run ledger makes every tick observable, and the checks export to Parquet and a PyTorch DataLoader",
+    "date": "2026-12-13",
+    "features": [
+      "cli",
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "data-pipeline",
+      "ice-rink",
+      "pytorch",
+      "parquet",
+      "observability",
+      "multimodal",
+      "ai"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-ice-rink-resurfacing?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-ice-rink-resurfacing/main/.github/social-preview.png"
+  },
+  {
     "name": "harpsichord restoration workshop",
     "repo": "pixeltable-harpsichord-workshop-memory",
     "url": "https://github.com/pierrebrunelle/pixeltable-harpsichord-workshop-memory",
