@@ -1,5 +1,29 @@
 [
   {
+    "name": "church bell change ringing",
+    "repo": "pixeltable-bell-tower-peal-book",
+    "url": "https://github.com/pierrebrunelle/pixeltable-bell-tower-peal-book",
+    "pitch": "A change-ringing peal book as a command-line tool: Pixeltable tables for towers, peals and ringers, custom @pxt.uda aggregates for full peals, pace and methods rung, and a schema that evolves with pxt schema diff/update",
+    "date": "2026-12-14",
+    "features": [
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "cli",
+      "bell-ringing",
+      "change-ringing",
+      "church-bells",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-bell-tower-peal-book?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-bell-tower-peal-book/main/.github/social-preview.png"
+  },
+  {
     "name": "ice rink resurfacing",
     "repo": "pixeltable-ice-rink-resurfacing",
     "url": "https://github.com/pierrebrunelle/pixeltable-ice-rink-resurfacing",
