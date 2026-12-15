@@ -1,5 +1,30 @@
 [
   {
+    "name": "city decibel patrol",
+    "repo": "pixeltable-decibel-patrol",
+    "url": "https://github.com/pierrebrunelle/pixeltable-decibel-patrol",
+    "pitch": "A night-time decibel patrol as a Pixeltable media pipeline: audio_splitter cuts each street recording into one-second sound levels and silence-aware loud events, YOLOX counts traffic in the video frames, and Claude Haiku writes one patrol note per stop",
+    "date": "2026-12-15",
+    "features": [
+      "computed",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "multimodal",
+      "noise-monitoring",
+      "decibel",
+      "object-detection",
+      "ai",
+      "data-infrastructure",
+      "computed-columns"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-decibel-patrol?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-decibel-patrol/main/.github/social-preview.png"
+  },
+  {
     "name": "church bell change ringing",
     "repo": "pixeltable-bell-tower-peal-book",
     "url": "https://github.com/pierrebrunelle/pixeltable-bell-tower-peal-book",
