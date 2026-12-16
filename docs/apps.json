@@ -1,5 +1,29 @@
 [
   {
+    "name": "canal lock passages",
+    "repo": "pixeltable-canal-lock-passages",
+    "url": "https://github.com/pierrebrunelle/pixeltable-canal-lock-passages",
+    "pitch": "Canal lock passages dashboard: a lock keeper's logbook becomes water-use, waiting-time and delay reports, with keeper notes searchable by similarity, as group_by reports in a static HTML page",
+    "date": "2026-12-16",
+    "features": [
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "analytics",
+      "canal",
+      "waterways",
+      "lock-keeper",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-canal-lock-passages?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-canal-lock-passages/main/.github/social-preview.png"
+  },
+  {
     "name": "city decibel patrol",
     "repo": "pixeltable-decibel-patrol",
     "url": "https://github.com/pierrebrunelle/pixeltable-decibel-patrol",
