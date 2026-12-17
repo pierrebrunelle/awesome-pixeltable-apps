@@ -1,5 +1,31 @@
 [
   {
+    "name": "arborist hazard memos",
+    "repo": "pixeltable-arborist-hazard-memos",
+    "url": "https://github.com/pierrebrunelle/pixeltable-arborist-hazard-memos",
+    "pitch": "Arborist hazard memos: street-walk voice memos transcribed with WhisperX, sent out as an Excel label sheet, re-imported with import_excel, validated with a Pydantic model and diffed across table versions",
+    "date": "2026-12-17",
+    "features": [
+      "versioning",
+      "computed",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "data-labeling",
+      "arborist",
+      "whisperx",
+      "data-versioning",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-arborist-hazard-memos?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-arborist-hazard-memos/main/.github/social-preview.png"
+  },
+  {
     "name": "canal lock passages",
     "repo": "pixeltable-canal-lock-passages",
     "url": "https://github.com/pierrebrunelle/pixeltable-canal-lock-passages",
