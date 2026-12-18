@@ -1,5 +1,29 @@
 [
   {
+    "name": "pendulum escapement regulation",
+    "repo": "pixeltable-pendulum-escapement",
+    "url": "https://github.com/pierrebrunelle/pixeltable-pendulum-escapement",
+    "pitch": "Pendulum escapement regulation audit trail: custom UDAs, immutable snapshots, on_error recovery, pxt revert, and pxt rename",
+    "date": "2026-12-18",
+    "features": [
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "data-versioning",
+      "horology",
+      "audit-trail",
+      "data-recovery",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-pendulum-escapement?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-pendulum-escapement/main/.github/social-preview.png"
+  },
+  {
     "name": "arborist hazard memos",
     "repo": "pixeltable-arborist-hazard-memos",
     "url": "https://github.com/pierrebrunelle/pixeltable-arborist-hazard-memos",
