@@ -1,5 +1,32 @@
 [
   {
+    "name": "herbarium specimen sheets",
+    "repo": "pixeltable-herbarium-sheets",
+    "url": "https://github.com/pierrebrunelle/pixeltable-herbarium-sheets",
+    "pitch": "A herbarium specimen sheet intake API: multipart uploads of scanned sheets, computed scan-resolution bands, and reproducible random and family-stratified review samples, served by pxt service",
+    "date": "2026-12-19",
+    "features": [
+      "serving",
+      "computed",
+      "indexes",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "herbarium",
+      "botany",
+      "specimen",
+      "fastapi",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-herbarium-sheets?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-herbarium-sheets/main/.github/social-preview.png"
+  },
+  {
     "name": "pendulum escapement regulation",
     "repo": "pixeltable-pendulum-escapement",
     "url": "https://github.com/pierrebrunelle/pixeltable-pendulum-escapement",
