@@ -1,5 +1,30 @@
 [
   {
+    "name": "karst speleothem calcite laminae",
+    "repo": "pixeltable-speleothem-laminae",
+    "url": "https://github.com/pierrebrunelle/pixeltable-speleothem-laminae",
+    "pitch": "Karst speleothem calcite laminae batch ETL: Parquet import, custom @pxt.iterator view, concurrent writers benchmark, and LanceDB vector export",
+    "date": "2026-12-20",
+    "features": [
+      "concurrency",
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "etl",
+      "speleothem",
+      "paleoclimate",
+      "geochemistry",
+      "concurrency",
+      "multimodal",
+      "ai"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-speleothem-laminae?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-speleothem-laminae/main/.github/social-preview.png"
+  },
+  {
     "name": "herbarium specimen sheets",
     "repo": "pixeltable-herbarium-sheets",
     "url": "https://github.com/pierrebrunelle/pixeltable-herbarium-sheets",
