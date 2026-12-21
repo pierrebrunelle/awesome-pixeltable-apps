@@ -1,5 +1,31 @@
 [
   {
+    "name": "glassblowing marvering glory-hole annealing",
+    "repo": "pixeltable-glassblowing-marver",
+    "url": "https://github.com/pierrebrunelle/pixeltable-glassblowing-marver",
+    "pitch": "Glassblowing marvering video-segment RAG agent with LLM-as-judge grading, dual embedding indexes, and index lifecycle ops",
+    "date": "2026-12-21",
+    "features": [
+      "computed",
+      "indexes",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "rag",
+      "glassblowing",
+      "video-rag",
+      "multimodal",
+      "ai",
+      "data-infrastructure",
+      "computed-columns"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-glassblowing-marver?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-glassblowing-marver/main/.github/social-preview.png"
+  },
+  {
     "name": "karst speleothem calcite laminae",
     "repo": "pixeltable-speleothem-laminae",
     "url": "https://github.com/pierrebrunelle/pixeltable-speleothem-laminae",
