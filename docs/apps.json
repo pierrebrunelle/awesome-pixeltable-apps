@@ -1,5 +1,30 @@
 [
   {
+    "name": "airport de-icing pad treatments",
+    "repo": "pixeltable-deicing-pad-log",
+    "url": "https://github.com/pierrebrunelle/pixeltable-deicing-pad-log",
+    "pitch": "Migrate an airport de-icing log from SQLite with a scheduled, idempotent pipeline and time-zone-aware computed columns",
+    "date": "2026-12-22",
+    "features": [
+      "computed",
+      "indexes"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "data-pipeline",
+      "aviation",
+      "time-zones",
+      "etl",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-deicing-pad-log?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-deicing-pad-log/main/.github/social-preview.png"
+  },
+  {
     "name": "glassblowing marvering glory-hole annealing",
     "repo": "pixeltable-glassblowing-marver",
     "url": "https://github.com/pierrebrunelle/pixeltable-glassblowing-marver",
