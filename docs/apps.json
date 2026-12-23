@@ -1,5 +1,30 @@
 [
   {
+    "name": "Mushroom foray finds",
+    "repo": "pixeltable-mushroom-foray",
+    "url": "https://github.com/pierrebrunelle/pixeltable-mushroom-foray",
+    "pitch": "Command-line foray book that resolves mushroom names with an async, rate-limited lookup in a computed column",
+    "date": "2026-12-23",
+    "features": [
+      "computed",
+      "indexes"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "cli",
+      "mycology",
+      "gbif",
+      "biodiversity",
+      "multimodal",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-mushroom-foray?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-mushroom-foray/main/.github/social-preview.png"
+  },
+  {
     "name": "airport de-icing pad treatments",
     "repo": "pixeltable-deicing-pad-log",
     "url": "https://github.com/pierrebrunelle/pixeltable-deicing-pad-log",
