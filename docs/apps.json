@@ -1,5 +1,31 @@
 [
   {
+    "name": "numismatic coin scans",
+    "repo": "pixeltable-numismatic-coins",
+    "url": "https://github.com/pierrebrunelle/pixeltable-numismatic-coins",
+    "pitch": "Inspect scanned coins: tile each scan, find dark defects, draw them and score the detector against marked defects",
+    "date": "2026-12-24",
+    "features": [
+      "cli",
+      "computed",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "multimodal",
+      "numismatics",
+      "coins",
+      "image-inspection",
+      "object-detection",
+      "observability",
+      "ai"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-numismatic-coins?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-numismatic-coins/main/.github/social-preview.png"
+  },
+  {
     "name": "Mushroom foray finds",
     "repo": "pixeltable-mushroom-foray",
     "url": "https://github.com/pierrebrunelle/pixeltable-mushroom-foray",
