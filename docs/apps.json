@@ -1,5 +1,29 @@
 [
   {
+    "name": "Kite festival entries",
+    "repo": "pixeltable-kite-festival",
+    "url": "https://github.com/pierrebrunelle/pixeltable-kite-festival",
+    "pitch": "A static kite festival scoreboard with joined standings, judged scores and a clean schema, built from three Pixeltable tables",
+    "date": "2026-12-25",
+    "features": [
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "analytics",
+      "kite",
+      "festival",
+      "scoreboard",
+      "group-by",
+      "multimodal",
+      "ai"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-kite-festival?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-kite-festival/main/.github/social-preview.png"
+  },
+  {
     "name": "numismatic coin scans",
     "repo": "pixeltable-numismatic-coins",
     "url": "https://github.com/pierrebrunelle/pixeltable-numismatic-coins",
