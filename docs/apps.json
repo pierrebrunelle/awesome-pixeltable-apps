@@ -1,5 +1,31 @@
 [
   {
+    "name": "Kilim rug wear marks",
+    "repo": "pixeltable-kilim-rug-wear",
+    "url": "https://github.com/pierrebrunelle/pixeltable-kilim-rug-wear",
+    "pitch": "Correct image labels in a JSON Lines file, import them back, compare versions and export COCO",
+    "date": "2026-12-26",
+    "features": [
+      "versioning",
+      "computed",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "data-labeling",
+      "kilim",
+      "annotation",
+      "image-labeling",
+      "coco-dataset",
+      "ollama",
+      "data-versioning"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-kilim-rug-wear?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-kilim-rug-wear/main/.github/social-preview.png"
+  },
+  {
     "name": "Kite festival entries",
     "repo": "pixeltable-kite-festival",
     "url": "https://github.com/pierrebrunelle/pixeltable-kite-festival",
