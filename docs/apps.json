@@ -1,5 +1,29 @@
 [
   {
+    "name": "clock tower winding",
+    "repo": "pixeltable-clock-tower-winding",
+    "url": "https://github.com/pierrebrunelle/pixeltable-clock-tower-winding",
+    "pitch": "Keep an audit trail of clock tower windings, read older versions, snapshot a clean state and revert a bad batch",
+    "date": "2026-12-27",
+    "features": [
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "data-versioning",
+      "clock-tower",
+      "audit-trail",
+      "data-recovery",
+      "version-history",
+      "multimodal",
+      "ai"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-clock-tower-winding?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-clock-tower-winding/main/.github/social-preview.png"
+  },
+  {
     "name": "Kilim rug wear marks",
     "repo": "pixeltable-kilim-rug-wear",
     "url": "https://github.com/pierrebrunelle/pixeltable-kilim-rug-wear",
