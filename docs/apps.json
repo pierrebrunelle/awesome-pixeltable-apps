@@ -1,5 +1,32 @@
 [
   {
+    "name": "Salt Pan Brine Density",
+    "repo": "pixeltable-salt-pan-evaporation",
+    "url": "https://github.com/pierrebrunelle/pixeltable-salt-pan-evaporation",
+    "pitch": "Salt pan brine density & evaporation telemetry API with Pixeltable FastAPIRouter, self-hosted FastAPI mounting, and ResultCursor NDJSON streaming",
+    "date": "2026-12-28",
+    "features": [
+      "cloud",
+      "serving",
+      "data-rw",
+      "computed"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "cloud",
+      "fastapi",
+      "streaming",
+      "ndjson",
+      "concurrency",
+      "telemetry",
+      "rest-api"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-salt-pan-evaporation?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-salt-pan-evaporation/main/.github/social-preview.png"
+  },
+  {
     "name": "clock tower winding",
     "repo": "pixeltable-clock-tower-winding",
     "url": "https://github.com/pierrebrunelle/pixeltable-clock-tower-winding",
