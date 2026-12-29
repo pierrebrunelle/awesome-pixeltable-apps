@@ -1,5 +1,31 @@
 [
   {
+    "name": "avalanche transceiver rescue drills",
+    "repo": "pixeltable-avalanche-rescue-drills",
+    "url": "https://github.com/pierrebrunelle/pixeltable-avalanche-rescue-drills",
+    "pitch": "Turn avalanche rescue training drills into an Apache Iceberg archive and round-trip corrections",
+    "date": "2026-12-29",
+    "features": [
+      "io",
+      "cli",
+      "indexes"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "etl",
+      "apache-iceberg",
+      "avalanche",
+      "rescue-training",
+      "cli",
+      "json",
+      "multimodal"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-avalanche-rescue-drills?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-avalanche-rescue-drills/main/.github/social-preview.png"
+  },
+  {
     "name": "Salt Pan Brine Density",
     "repo": "pixeltable-salt-pan-evaporation",
     "url": "https://github.com/pierrebrunelle/pixeltable-salt-pan-evaporation",
