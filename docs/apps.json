@@ -1,5 +1,32 @@
 [
   {
+    "name": "letterpress print jobs",
+    "repo": "pixeltable-letterpress-job-drops",
+    "url": "https://github.com/pierrebrunelle/pixeltable-letterpress-job-drops",
+    "pitch": "Load letterpress print-job drop folders of Parquet files into Pixeltable from a command-line tool, locally or on Pixeltable Cloud",
+    "date": "2026-12-30",
+    "features": [
+      "cli",
+      "cloud",
+      "computed",
+      "indexes"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "cli",
+      "letterpress",
+      "parquet",
+      "printing",
+      "cloud",
+      "multimodal",
+      "ai"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-letterpress-job-drops?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-letterpress-job-drops/main/.github/social-preview.png"
+  },
+  {
     "name": "avalanche transceiver rescue drills",
     "repo": "pixeltable-avalanche-rescue-drills",
     "url": "https://github.com/pierrebrunelle/pixeltable-avalanche-rescue-drills",
