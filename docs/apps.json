@@ -1,5 +1,32 @@
 [
   {
+    "name": "marionette puppet maintenance",
+    "repo": "pixeltable-marionette-maintenance",
+    "url": "https://github.com/pierrebrunelle/pixeltable-marionette-maintenance",
+    "pitch": "Find repair instructions and illustrations for marionettes and check spare parts through MCP",
+    "date": "2026-12-31",
+    "features": [
+      "agents",
+      "computed",
+      "indexes",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "rag",
+      "mcp",
+      "clip",
+      "sentence-transformers",
+      "multimodal",
+      "ai-agents",
+      "ai"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-marionette-maintenance?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-marionette-maintenance/main/.github/social-preview.png"
+  },
+  {
     "name": "letterpress print jobs",
     "repo": "pixeltable-letterpress-job-drops",
     "url": "https://github.com/pierrebrunelle/pixeltable-letterpress-job-drops",
