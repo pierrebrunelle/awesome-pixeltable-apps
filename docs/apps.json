@@ -1,5 +1,30 @@
 [
   {
+    "name": "volcano seismograph pulses",
+    "repo": "pixeltable-volcano-seismograph-pulses",
+    "url": "https://github.com/pierrebrunelle/pixeltable-volcano-seismograph-pulses",
+    "pitch": "Migrate seismograph records from SQLite and process scheduled incremental exports",
+    "date": "2027-01-01",
+    "features": [
+      "cloud",
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "data-pipeline",
+      "opentelemetry",
+      "data-migration",
+      "scheduled-pipeline",
+      "seismograph",
+      "cloud",
+      "time-series"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-volcano-seismograph-pulses?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-volcano-seismograph-pulses/main/.github/social-preview.png"
+  },
+  {
     "name": "marionette puppet maintenance",
     "repo": "pixeltable-marionette-maintenance",
     "url": "https://github.com/pierrebrunelle/pixeltable-marionette-maintenance",
