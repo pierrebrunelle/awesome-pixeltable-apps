@@ -1,5 +1,29 @@
 [
   {
+    "name": "jigsaw puzzle assembly",
+    "repo": "pixeltable-jigsaw-puzzle-assembly",
+    "url": "https://github.com/pierrebrunelle/pixeltable-jigsaw-puzzle-assembly",
+    "pitch": "Evaluate jigsaw piece detections, save annotated images, and review assembly notes",
+    "date": "2027-01-02",
+    "features": [
+      "media"
+    ],
+    "topics": [
+      "pixeltable",
+      "pixeltable-example",
+      "python",
+      "multimodal",
+      "object-detection",
+      "computer-vision",
+      "media-pipeline",
+      "jigsaw-puzzle",
+      "ai",
+      "data-infrastructure"
+    ],
+    "codespaces": "https://codespaces.new/pierrebrunelle/pixeltable-jigsaw-puzzle-assembly?quickstart=1",
+    "image": "https://raw.githubusercontent.com/pierrebrunelle/pixeltable-jigsaw-puzzle-assembly/main/.github/social-preview.png"
+  },
+  {
     "name": "volcano seismograph pulses",
     "repo": "pixeltable-volcano-seismograph-pulses",
     "url": "https://github.com/pierrebrunelle/pixeltable-volcano-seismograph-pulses",
